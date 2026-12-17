@@ -13,6 +13,9 @@ export const metadata: Metadata = {
     "React Developer",
     "Next.js Developer",
   ],
+  icons: {
+    icon: "/irfan.webp",
+  },
 };
 
 export default function RootLayout({
