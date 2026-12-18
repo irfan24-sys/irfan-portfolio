@@ -678,12 +678,14 @@ function Hero() {
           </span>
 
           <a
-            href="linkedin.com/in/muhammed-irfan-24gmailcom"
-            className="flex items-center gap-2 rounded-full px-3 py-2 text-[10px] font-bold transition hover:bg-[#F1E9DC]"
-          >
-            <Globe size={14} /> 
-LINKEDIN
-          </a>
+  href="https://www.linkedin.com/in/muhammed-irfan-24gmailcom/"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="flex items-center gap-2 rounded-full px-3 py-2 text-[10px] font-bold transition hover:bg-[#F1E9DC]"
+>
+  <Globe size={14} />
+  LINKEDIN
+</a>
 
           <a
             href="mailto:irfanayanikkad24@gmail.com"
