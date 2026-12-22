@@ -970,14 +970,18 @@ function Projects() {
                         DISCUSS PROJECT <ArrowUpRight size={15} />
                       </a>
 
-                      {project.websiteUrl && (
+                     {project.websiteUrl && (
   <a
     href={project.websiteUrl}
     target="_blank"
     rel="noopener noreferrer"
+    onClick={(e) => {
+      e.stopPropagation();
+    }}
     className="inline-flex items-center gap-2 rounded-full border border-[#D8CEBD] px-5 py-3 text-xs font-bold text-[#292522] transition hover:border-[#A50018] hover:text-[#A50018]"
   >
-    <Globe size={15} /> WEBSITE DETAILS
+    <Globe size={15} />
+    VISIT LIVE WEBSITE
     <ArrowUpRight size={14} />
   </a>
 )}
