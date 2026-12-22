@@ -71,6 +71,7 @@ const projects = [
       "A full-stack e-commerce platform featuring product management, user authentication, shopping cart functionality, REST APIs and MongoDB integration.",
     stack: ["MongoDB", "Express.js", "React", "Node.js", "Next.js"],
     color: "#A50018",
+    websiteUrl: "https://product-app-sand-pi.vercel.app/",
   },
   {
     number: "02",
@@ -80,6 +81,7 @@ const projects = [
       "A modern job portal connecting job seekers and employers with job listings, applications, employer verification, dashboards and interview scheduling.",
     stack: ["Next.js", "TypeScript", "Node.js", "MongoDB", "Tailwind CSS"],
     color: "#D4AF37",
+    websiteUrl: "https://hire-nest-frontend-phi.vercel.app",
   },
   {
     number: "03",
@@ -89,6 +91,7 @@ const projects = [
       "A platform designed to connect customers with local professionals such as electricians, plumbers and carpenters.",
     stack: ["React", "Node.js", "Express.js", "MongoDB"],
     color: "#A50018",
+    websiteUrl: "https://handy-hub-frontend.vercel.app/", // Add Handy Hub website URL
   },
 ];
 
@@ -967,12 +970,17 @@ function Projects() {
                         DISCUSS PROJECT <ArrowUpRight size={15} />
                       </a>
 
-                      <a
-                        href="#contact"
-                        className="inline-flex items-center gap-2 rounded-full border border-[#D8CEBD] px-5 py-3 text-xs font-bold text-[#292522] transition hover:border-[#A50018] hover:text-[#A50018]"
-                      >
-                        <Globe size={15} /> WEBSITE DETAILS
-                      </a>
+                      {project.websiteUrl && (
+  <a
+    href={project.websiteUrl}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-flex items-center gap-2 rounded-full border border-[#D8CEBD] px-5 py-3 text-xs font-bold text-[#292522] transition hover:border-[#A50018] hover:text-[#A50018]"
+  >
+    <Globe size={15} /> WEBSITE DETAILS
+    <ArrowUpRight size={14} />
+  </a>
+)}
                     </div>
                   </div>
                 </div>
